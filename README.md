@@ -118,8 +118,3 @@ La configuración en `pytest.ini` ejecuta la suite con cobertura (`--cov=app
 --cov-report=term-missing`). El pipeline de CI (`.github/workflows/ci.yml`) falla si la
 cobertura baja del 80% (`--cov-fail-under=80`).
 
-## CI
-
-`.github/workflows/ci.yml` instala las dependencias de desarrollo y ejecuta `pytest`
-con cobertura mínima del 80% en cada push/PR a `main`/`master`.
-
